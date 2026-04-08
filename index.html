@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Ferrari</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #b56576; /* pink background as in image */
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #c00000;
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .hero img {
+            width: 220px;
+            height: auto;
+            margin-right: 20px;
+        }
+
+        .hero-text {
+            font-style: italic;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: red;
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 2rem;
+        }
+
+        .timeline {
+            border-left: 3px solid red;
+            padding-left: 20px;
+        }
+
+        .timeline-item {
+            margin-bottom: 25px;
+        }
+
+        .timeline-item h3 {
+            color: yellow;
+            font-weight: bold;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: red;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 10px rgba(0,0,0,0.4);
+        }
+
+        .card h3 {
+            color: black;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: black;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 2px solid red;
+        }
+
+        .footer-small {
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+
+        .footer-large {
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero img {
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>La Ferrari</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#history">History</a>
+        <a href="#models">Famous Models</a>
+        <a href="#innovation">Innovations</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Ferrari_488_GTB_1X7A7211.jpg" alt="Ferrari Car">
+    <div class="hero-text">The Story of Speed, Innovation, and Passion</div>
+</div>
+
+<section id="about">
+    <h2>About Ferrari</h2>
+    <p>
+        Ferrari is one of the most famous sports car manufacturers in the world. Founded in 1939 by Enzo Ferrari in Italy, the company is known for producing high-performance vehicles that combine speed, luxury, and advanced engineering. Ferrari cars are widely recognized for their distinctive red color and strong presence in motorsport racing, especially Formula 1.
+    </p>
+</section>
+
+<section id="history">
+    <h2>History Timeline</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <h3>1939</h3>
+            <p>Enzo Ferrari founded Auto Avio Costruzioni, the company that would later become Ferrari.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>1947</h3>
+            <p>The first official Ferrari car, the 125 S, was produced.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>1950</h3>
+            <p>Ferrari entered the first Formula 1 World Championship.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>2000s</h3>
+            <p>Ferrari became one of the most successful racing teams in Formula 1 history.</p>
+        </div>
+    </div>
+</section>
+
+<section id="models">
+    <h2>Famous Ferrari Models</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/1989_Ferrari_F40_SCD_24.jpg" alt="Ferrari F40" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari F40</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Ferrari_Enzo_1.jpg" alt="Ferrari Enzo" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari Enzo</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Ferrari_LaFerrari.jpg" alt="Ferrari LaFerrari" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari LaFerrari</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Ferrari_488_GTB_1X7A7211.jpg" alt="Ferrari 488 GTB" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari 488 GTB</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/2021_Ferrari_SF90_Stradale_3.jpg" alt="Ferrari SF90" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari SF90</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/1962_Ferrari_250_GTO_34_2.jpg" alt="Ferrari 250 GTO" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari 250 GTO</h3>
+        </div>
+    </div>
+</section>
+
+<section id="innovation">
+    <h2>Key Innovations</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Ferrari_F1-75_in_Melbourne.jpg" alt="Ferrari Formula 1 Technology" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Formula 1 Technology</h3>
+            <p>Ferrari transfers racing technology directly into road cars.</p>
+        </div>
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Ferrari_488_Pista_Genf_2018.jpg" alt="Ferrari Aerodynamics" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Aerodynamics</h3>
+            <p>Advanced airflow designs improve speed and vehicle stability.</p>
+        </div>
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/2021_Ferrari_SF90_Stradale_3.jpg" alt="Ferrari Hybrid Engines" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Hybrid Engines</h3>
+            <p>Modern Ferrari cars combine electric motors with powerful engines.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Ferrari Gallery</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Ferrari_F40.jpg" alt="Ferrari F40" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari F40</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Ferrari_Enzo_1.jpg" alt="Ferrari Enzo" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari Enzo</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Ferrari_LaFerrari.jpg" alt="Ferrari LaFerrari" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari LaFerrari</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Ferrari_488_GTB_1X7A7211.jpg" alt="Ferrari 488 GTB" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari 488 GTB</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/2021_Ferrari_SF90_Stradale_3.jpg" alt="Ferrari SF90 Stradale" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari SF90 Stradale</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/1962_Ferrari_250_GTO_34_2.jpg" alt="Ferrari 250 GTO" style="width:100%; border-radius:10px; margin-bottom:10px;">
+            <h3>Ferrari 250 GTO</h3>
+        </div>
+    </div>
+
+    <div style="text-align:center; margin-top:30px;">
+        <button class="gallery-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})">Back to Top</button>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-small">La Ferrari - A Legacy of Speed</div>
+    <div class="footer-large">© 2024 Ferrari S.p.A. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
